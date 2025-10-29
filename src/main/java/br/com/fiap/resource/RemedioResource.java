@@ -9,7 +9,7 @@ import jakarta.ws.rs.core.Response;
 
 import java.util.ArrayList;
 
-@Path("/megafarma")
+@Path("/remedio")
 public class RemedioResource {
     private RemedioBO remedioBO = new RemedioBO();
 

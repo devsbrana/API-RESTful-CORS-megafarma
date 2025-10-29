@@ -10,7 +10,7 @@ import jakarta.ws.rs.core.Response;
 
 import java.util.ArrayList;
 
-@Path("/megafarmaplus")
+@Path("/cliente")
 public class ClienteResource {
     //atributos
     private ClienteBO clienteBO = new ClienteBO();
